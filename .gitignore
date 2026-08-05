@@ -1,8 +1,15 @@
-.idea/
-run/
-*.log
-*.log.gz
-*.jar
-.vscode/
+# Java / Gradle
 .gradle/
 build/
+bin/
+out/
+*.class
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
